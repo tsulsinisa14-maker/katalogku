@@ -281,3 +281,17 @@ img{max-width:100%}
 .links a.badge:hover{color:#fff;background:var(--grad);transform:translateY(-1px);box-shadow:0 6px 14px #6366f166}
 a.stat{transition:.2s}
 a.stat:hover{background:#ffffff26;transform:translateY(-2px)}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo-author {
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #6b7280;
+  -webkit-text-fill-color: #6b7280; /* supaya tidak ikut transparan kalau logo memakai gradasi */
+}

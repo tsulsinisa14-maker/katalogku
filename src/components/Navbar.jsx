@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { NavLink } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
 import { useFavorites } from '../context/FavoritesContext.jsx';
 import Icon from './Icon.jsx';
 
@@ -11,10 +11,24 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <div className="container nav-inner">
-        <NavLink to="/" className="logo" onClick={close}>
-          <Icon name="bag" size={22} /> KatalogKu
-        </NavLink>
-        <button className="burger" onClick={() => setOpen(!open)} aria-label="Menu">☰</button>
+        <Link to="/" className="logo" onClick={close}>
+          <Icon name="bag" size={24} />
+          <span className="logo-text">
+            <span className="logo-title">KatalogKu</span>
+            <span className="logo-author">Tsulsi Khoirunisa</span>
+          </span>
+        </Link>
+
+        <button
+          type="button"
+          className="burger"
+          onClick={() => setOpen(!open)}
+          aria-label="Menu"
+          aria-expanded={open}
+        >
+          ☰
+        </button>
+
         <nav className={open ? 'links open' : 'links'}>
           <NavLink to="/" end onClick={close}>Beranda</NavLink>
           <NavLink to="/produk" onClick={close}>Produk</NavLink>
