@@ -275,3 +275,9 @@ img{max-width:100%}
   .stats{gap:8px}
   .stat{min-width:0;flex:1;padding:10px 12px}
 }
+
+/* ===== Badge favorit sebagai tombol ===== */
+.links a.badge,.links a.badge.active{background:var(--grad);color:#fff;padding:6px 14px;margin-left:8px;transition:.2s}
+.links a.badge:hover{color:#fff;background:var(--grad);transform:translateY(-1px);box-shadow:0 6px 14px #6366f166}
+a.stat{transition:.2s}
+a.stat:hover{background:#ffffff26;transform:translateY(-2px)}

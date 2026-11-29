@@ -19,7 +19,9 @@ export default function Navbar() {
           <NavLink to="/" end onClick={close}>Beranda</NavLink>
           <NavLink to="/produk" onClick={close}>Produk</NavLink>
           <NavLink to="/catatan" onClick={close}>Catatan</NavLink>
-          <span className="badge"><Icon name="heart" size={14} fill /> {favorites.length}</span>
+          <NavLink to="/favorit" className="badge" onClick={close} aria-label="Lihat favorit">
+            <Icon name="heart" size={14} fill /> {favorites.length}
+          </NavLink>
         </nav>
       </div>
     </header>

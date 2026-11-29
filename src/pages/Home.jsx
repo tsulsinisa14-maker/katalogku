@@ -42,7 +42,7 @@ export default function Home() {
         <div className="stats">
           <div className="stat"><strong>{data ? data.total : '…'}</strong><span>Produk</span></div>
           <div className="stat"><strong>{cats ? cats.length : '…'}</strong><span>Kategori</span></div>
-          <div className="stat"><strong>{favorites.length}</strong><span>Favoritmu</span></div>
+          <Link to="/favorit" className="stat"><strong>{favorites.length}</strong><span>Favoritmu</span></Link>
         </div>
       </section>
 
@@ -67,17 +67,6 @@ export default function Home() {
             <ProductCard key={p.id} product={p} />
           ))}
         </div>
-      )}
-
-      {favorites.length > 0 && (
-        <>
-          <div className="section-head"><h2>Favoritmu</h2></div>
-          <div className="grid">
-            {favorites.map((p) => (
-              <ProductCard key={p.id} product={p} />
-            ))}
-          </div>
-        </>
       )}
     </>
   );

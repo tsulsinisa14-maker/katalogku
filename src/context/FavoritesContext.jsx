@@ -12,7 +12,18 @@ export function FavoritesProvider({ children }) {
     setFavorites((prev) =>
       prev.some((x) => x.id === p.id)
         ? prev.filter((x) => x.id !== p.id)
-        : [...prev, { id: p.id, title: p.title, thumbnail: p.thumbnail, price: p.price }]
+        : [
+            ...prev,
+            {
+              id: p.id,
+              title: p.title,
+              thumbnail: p.thumbnail,
+              price: p.price,
+              category: p.category,
+              rating: p.rating,
+              discountPercentage: p.discountPercentage,
+            },
+          ]
     );
 
   return (
